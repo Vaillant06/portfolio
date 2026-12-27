@@ -1,69 +1,99 @@
+import { motion as Motion, useReducedMotion } from "framer-motion";
+import ImageCarousel from "../ImageCarousel/ImageCarousel";
 import "./ProjectDetail.css";
 
-import ScrollReveal from "../ScrollReveal/ScrollReveal";
-import ProjectCarousel from "../ProjectCarousel/ProjectCarousel";
-
 export default function ProjectDetail({ project, refProp, onClose }) {
-  return (
-    <ScrollReveal>
-      <div ref={refProp} className="mt-5 mb-3 p-4 rounded project-detail-container">
-        <div className="d-flex justify-content-between align-items-center mb-5">
-          <h3 className="fw-bold detail-title mb-0">
-            {project.title}
-          </h3>
+  const prefersReducedMotion = useReducedMotion();
 
-          <button className="btn secondary" onClick={onClose}>
-            Close
-            <i className="bi bi-x-circle mx-1"></i>
-          </button>
+  return (
+    <Motion.div
+      ref={refProp}
+      className="bento-card project-detail-container mt-5"
+      initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      exit={prefersReducedMotion ? undefined : { opacity: 0, y: 12 }}
+      transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+    >
+      <div className="project-detail-header">
+        <div>
+          {project.period && (
+            <span className="font-mono-tech project-detail-period">
+              <i className="bi bi-calendar3 me-2" aria-hidden="true" />
+              {project.period}
+            </span>
+          )}
+          <h3 className="project-detail-title mb-0 mt-2">{project.title}</h3>
         </div>
 
-        <div className="row align-items-start p-2 mt-5">
-          <div className="col-lg-4">
-            <h4 className="fw-bold mb-2">Description</h4>
-            <h5 className="mb-5">{project.description}</h5>
+        <button
+          type="button"
+          className="project-close-btn"
+          onClick={onClose}
+          aria-label="Close project details"
+        >
+          <i className="bi bi-x-lg" aria-hidden="true" />
+        </button>
+      </div>
 
-            <h4 className="fw-bold">Tech Stack</h4>
-            <ul className="mb-5">
-              {project.tech.map((item, i) => (
-                <li key={i} className="fs-5">{item}</li>
+      <div className="row g-4 align-items-start mt-1">
+        {/* Left side: Details, Tech Stack, GitHub | Live Link */}
+        <div className="col-lg-5">
+          <div className="mb-4">
+            <h4 className="project-detail-subhead">Details</h4>
+            <ul className="project-detail-list mb-0">
+              {project.details.map((point, idx) => (
+                <li key={idx}>{point}</li>
               ))}
             </ul>
-            
-            {project.liveDemo && (<>
-            <h4 className="fw-bold">Live Demo</h4>
-            <a
-                href={project.liveDemo}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn primary mt-2 mb-5 px-4"
-            >
-              <i className="bi bi-lightbulb me-2"></i>
-                Live Demo
-            </a>
-            </>
-            )}
+          </div>
 
-            <h4 className="fw-bold">GitHub Repository</h4>
-            {project.repo && (<>
-            <a
+          <div className="mb-4">
+            <h4 className="project-detail-subhead">Tech Stack</h4>
+            <div className="d-flex flex-wrap gap-2">
+              {project.tech.map((techName) => (
+                <span key={techName} className="project-tech-tag font-mono-tech">
+                  {techName}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <div className="d-flex flex-wrap gap-3 pt-1">
+            {project.repo && (
+              <a
                 href={project.repo}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn primary mt-2 mb-5 px-4"
-            >
-              <i className="bi bi-folder2 me-2"></i>
-                GitHub Repo
-            </a>
-            </>
+                className="btn-outline-subtle"
+              >
+                <i className="bi bi-github" aria-hidden="true" />
+                <span>GitHub</span>
+              </a>
+            )}
+
+            {project.liveDemo && (
+              <a
+                href={project.liveDemo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-cta"
+              >
+                <i className="bi bi-box-arrow-up-right" aria-hidden="true" />
+                <span>Live Link</span>
+              </a>
             )}
           </div>
+        </div>
 
-          <div className="col-lg-8">
-            <ProjectCarousel project={project} />
-          </div>
+        {/* Right side: Project Image Carousel */}
+        <div className="col-lg-7">
+          <ImageCarousel
+            images={project.images}
+            label={`${project.title} screenshots`}
+            aspectRatio="16 / 10"
+          />
         </div>
       </div>
-    </ScrollReveal>
+    </Motion.div>
   );
 }

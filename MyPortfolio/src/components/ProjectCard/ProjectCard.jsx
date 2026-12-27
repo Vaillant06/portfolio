@@ -1,26 +1,32 @@
+import ScrollReveal from "../ScrollReveal/ScrollReveal";
 import "./ProjectCard.css";
 
-import ScrollReveal from "../ScrollReveal/ScrollReveal";
-
-export default function ProjectCard({ project, delay, isActive, onView }) {
+export default function ProjectCard({ project, delay = 0, isActive, onView }) {
   return (
-    <div className="col-md-4">
-      <ScrollReveal delay={delay}>
-        <div className={`card h-100 project-card ${isActive ? "active-card" : ""} fade-in-up`}>
-          <div className="card-body">
-            <h5 className="card-title fw-bold">{project.title}</h5>
-            <p className="card-text">{project.summary}</p>
-
-            <div className="small tech-preview text-light mb-3">
-              {project.tech.slice(0, 3).join(" • ")}
+    <div className="col-lg-4 col-md-6">
+      <ScrollReveal delay={delay} className="h-100">
+        <article
+          className={`bento-card project-card h-100 ${isActive ? "active-card" : ""}`}
+        >
+          <div className="project-card-body">
+            <div>
+              <h3 className="project-card-title">{project.title}</h3>
+              <p className="project-card-desc">{project.summary}</p>
             </div>
 
-            <button className="btn primary" onClick={onView}>
-                <i className="bi bi-eye me-2"></i>
-                View
-            </button>
+            <div className="project-card-footer">
+              <button
+                type="button"
+                className="btn-cta project-view-btn"
+                onClick={onView}
+                aria-expanded={isActive}
+              >
+                <i className="bi bi-eye" aria-hidden="true" />
+                <span>View</span>
+              </button>
+            </div>
           </div>
-        </div>
+        </article>
       </ScrollReveal>
     </div>
   );

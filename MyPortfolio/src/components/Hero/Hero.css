@@ -1,3 +1,86 @@
-.hero-animation {
-    background: linear-gradient(120deg, #1f1f1f, #111);
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 6.5rem 0 4rem;
+  overflow: hidden;
+}
+
+.hero-floating-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-floating-badge {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(39, 39, 42, 0.45);
+  border: 1px solid rgba(250, 250, 250, 0.06);
+  color: #fb923c;
+  font-size: 1.25rem;
+  opacity: 0.2;
+}
+
+.hero-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2.5rem, 5.2vw, 4.1rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fafafa;
+}
+
+.hero-name-highlight {
+  color: #fb923c;
+}
+
+.hero-tagline {
+  color: #a1a1aa;
+  font-size: clamp(1.08rem, 1.8vw, 1.32rem);
+  line-height: 1.65;
+  max-width: 540px;
+}
+
+.hero-image-frame {
+  width: 100%;
+  max-width: 390px;
+  padding: 0.75rem;
+  background: linear-gradient(145deg, rgba(39, 39, 42, 0.95), rgba(24, 24, 27, 0.98));
+  border: 1px solid rgba(251, 146, 60, 0.26);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 32px rgba(234, 88, 12, 0.12);
+}
+
+.hero-image-inner {
+  overflow: hidden;
+  border-radius: 12px;
+  aspect-ratio: 4 / 5;
+  background-color: #18181b;
+}
+
+.hero-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-image-frame:hover .hero-portrait {
+  transform: scale(1.03);
+}
+
+@media (max-width: 991.98px) {
+  .hero-floating-badge {
+    display: none;
+  }
+
+  .hero-image-frame {
+    max-width: 320px;
+  }
 }

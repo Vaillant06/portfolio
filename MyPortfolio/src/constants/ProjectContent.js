@@ -1,109 +1,107 @@
-
 const projectContent = [
-    {
-      id:1,
-      title: "Quick Connect - Volunteer Matching Platform",
-      summary:
-        "Designed and developed a full-stack platform enabling NGOs to connect with volunteers through intelligent skill, availability and location-based matching.",
-      description:
-        "Developed a full-stack volunteer matching platform with intelligent skill, availability, and location-based recommendations. Implemented a scoring algorithm, interactive maps using React-Leaflet, and a responsive interface powered by FastAPI and PostgreSQL.",
-      tech: ["FastAPI", "React.js", "PostgreSQL"],
-      repo: "https://github.com/Vaillant06/QuickConnect",
-      liveDemo: "https://quick-connect-zeta.vercel.app/",
-      images:[
-        "/images/QC1.png",
-        "/images/QC2.png",
-        "/images/QC3.png",
-        "/images/QC4.png"
-      ]  
-    },
-        {
-      id: 2,
-      title: "Alabiba - Shopping Cart Application",
-      summary: 
-        "A responsive e-commerce web application featuring product browsing, search and filtering, shopping cart management, and order placement.",
-      description:
-        "Developed a responsive e-commerce application featuring product browsing, search and filtering, shopping cart management, and order placement. Designed an intuitive user interface to deliver a seamless online shopping experience with efficient state management.",
-      tech: ["Node.js", "Express.js", "React.js", "MongoDB"],
-      liveDemo: "https://alabiba-frontend.vercel.app/",
-      repo: "https://github.com/Vaillant06/Alabiba-Shopping-cart-app",
-      images: [
-        "/images/alabiba1.png",
-        "/images/alabiba2.png",
-        "/images/alabiba3.png",
-        "/images/alabiba4.png",
-        "/images/alabiba5.png",
-        "/images/alabiba6.png",
-        "/images/alabiba7.png"
-      ]
-    },
-    {
-      id: 3,
-      title: "Real Time Crack Detection System",
-      summary:
-        "Real Time Detecting cracks in concrete as well as roads using ML + CV to support early maintenance decisions.",
-      description:
-  "Built a real-time crack detection application using deep learning and computer vision to detect structural defects from live video streams. Developed a responsive web dashboard for instant visualization of detection results, enabling efficient infrastructure inspection and monitoring.",
-      tech: ["Python", "OpenCV", "TensorFlow", "Flask"],
-      repo : "https://github.com/Vaillant06/Crack_Detection",
-      images: ["/images/crackDetection01.jpg", 
-        "/images/crackDetection02.jpg", 
-        "/images/crackDetection03.jpg",
-        "/images/crackDetection04.jpg",
-        "/images/crackDetection05.jpg"
-      ]
-    },
-    {
-      id: 4,
-      title: "Real Time License Plate Detection System",
-      summary:
-        "Real Time Detecting License Plates of vehicles using ML + CV for security and monitoring purposes.",
-      description:
-        "Built a real-time license plate detection and recognition system using YOLO to identify vehicle registration numbers from live video feeds. Developed a responsive web interface for instant detection visualization, supporting automated traffic monitoring and access control.",
-      tech: ["Python", "OpenCV", "TensorFlow"],
-      repo : "https://github.com/Vaillant06/LicensePlateDetection",
-      images: ["/images/LicensePlate01.png",
-        "/images/LicensePlate02.png",
-        "/images/LicensePlate03.png",
-        "/images/LicensePlate04.png",
-        "/images/LicensePlate05.png"
-      ]
-    },
-    {
-      id: 5,
-      title: "Complaint Management System",
-      summary:
-        "Platform for reporting & resolving intra-community issues with transparency.",
-      description:
-        "Developed a full-stack complaint management system that enables users to submit, track, and manage complaints through a centralized platform. Implemented role-based access, status tracking, and an intuitive dashboard to streamline issue resolution and improve communication.",
-      tech: ["Flask", "PostgreSQL", "Bootstrap"],
-      repo : "https://github.com/Vaillant06/ComplaintManagementSystem",
-      images: [
-        "/images/cmsAdminDashboard.png",
-        "/images/cmsSummary.png",
-        "/images/cmsAnalytics1.png",
-        "/images/cmsAnalytics2.png",
-        "/images/cmsAnalytics3.png"
-      ]
-    },
-    {
-      id: 6,
-      title: "Personalized Expense Tracker",
-      summary:
-        "Personalized application helpful for college students to view and maintain their expenses.",
-      description:
-        "Built a personalized expense tracking application that helps users monitor income, expenses, and spending patterns. Implemented category-wise expense management, interactive visualizations, and insightful summaries to support better financial decision-making.",
-      tech: ["Flask", "SQLite", "BootStrap"],
-      repo : "https://github.com/Vaillant06/expense-tracker",
-      images: [
-        "/images/ExpenseTrackerLanding.jpeg",
-        "/images/ExpenseTrackerRegister.jpeg",
-        "/images/ExpenseTrackerLogin.jpeg",
-        "/images/ExpenseTrackerDashboard.jpeg",
-        "/images/ExpenseTrackerAddExpense.png"
-      ]
-    }
-  ];
-
+  {
+    id: "wallspect",
+    title: "WallSpect - Wall Crack Detection System",
+    period: "Nov 2026 - Dec 2026",
+    summary:
+      "WallSpect is an AI-Powered Wall Crack Detection system for infrastructure inspection supporting image and video analysis.",
+    details: [
+      "Fine-tuned a pre-trained YOLOv8 model for infrastructure inspection.",
+      "Achieved 87.5% bounding-box precision and 81.6% mask precision on instance segmentation.",
+      "Incorporated the model in a web interface to detect uploaded crack images and videos.",
+      "Currently working on a live crack detection system."
+    ],
+    tech: ["React", "FastAPI", "OpenCV", "Docker"],
+    repo: "https://github.com/Vaillant06/Crack_Detection",
+    liveDemo: "https://wallspect.onrender.com/",
+    images: [
+      "/images/wallspect_01.png",
+      "/images/wallspect_02.png",
+      "/images/wallspect_03.png"
+    ]
+  },
+  {
+    id: "roger",
+    title: "Roger - Personalized Local AI Agent",
+    period: "Dec 2026",
+    summary:
+      "Roger is an offline-first, personalized AI assistant with a ChatGPT-inspired interface for programming assistance, conceptual understanding, and multimodal document analysis.",
+    details: [
+      "Built a conversational AI interface for interacting with locally hosted language models.",
+      "Integrated two Ollama models: Qwen2.5-Coder:3B for programming tasks and Qwen2.5-VL:3B for image and document understanding.",
+      "Used FastAPI for backend services and SQLite for persistent data storage.",
+      "Used Beautiful Soup for online web access to retrieve recent information beyond the knowledge available in local models."
+    ],
+    tech: ["React", "FastAPI", "SQLite", "Ollama", "BeautifulSoup"],
+    repo: "https://github.com/Vaillant06/roger-personalized-agent",
+    images: [
+      "/images/roger_01.png",
+      "/images/roger_02.png",
+      "/images/roger_03.png"
+    ]
+  },
+  {
+    id: "snuc-orientation",
+    title: "SNUC Orientation - Staff Orientation Web Application",
+    period: "Jul 2026 - Aug 2026",
+    summary:
+      "SNUC Orientation is a web application designed to streamline the onboarding and orientation process for newly recruited staff at SNUC, providing a centralized digital platform for orientation materials and institutional resources.",
+    details: [
+      "Collaborated on developing the frontend using React, building an interactive and user-friendly interface for the orientation platform.",
+      "Implemented cloud-based asset storage using Cloudinary for managing and retrieving application media and resources.",
+      "Integrated frontend components with backend services to enable dynamic content presentation.",
+      "Planned to be used for the upcoming academic year."
+    ],
+    tech: ["React", "Node.js", "Express.js", "Supabase", "Cloudinary"],
+    repo: "https://github.com/ShukuNinja/SNUC_Orientation_Final",
+    liveDemo: "https://snuc-orientation-final.onrender.com/",
+    images: [
+      "/images/snuc_01.png",
+      "/images/snuc_02.png",
+      "/images/snuc_03.png"
+    ]
+  },
+  {
+    id: "markme",
+    title: "MarkMe - College Attendance Marking System",
+    period: "Aug 2026 - Oct 2026",
+    summary:
+      "MarkMe is an attendance marking system specialized for SSN that streamlines attendance marking by allowing faculty members to paste student attendance numbers instead of manually selecting individual students.",
+    details: [
+      "Developed a college-specific attendance management system that simplifies attendance marking through bulk entry of student attendance numbers.",
+      "Implemented Google OAuth 2.0 authentication with institutional email restrictions to ensure authorized faculty access.",
+      "Integrated Google Drive to enable faculty to select and manage attendance Excel sheets.",
+      "Incorporated attendance analytics to help faculty monitor subject-wise attendance and identify students falling below attendance thresholds."
+    ],
+    tech: ["React", "FastAPI", "PostgreSQL", "OAuth 2.0"],
+    repo: "https://github.com/Vaillant06/MarkMe",
+    images: [
+      "/images/markme_01.png",
+      "/images/markme_02.png",
+      "/images/markme_03.png"
+    ]
+  },
+  {
+    id: "campusone",
+    title: "CampusOne - Centralized Platform for College Students",
+    period: "Sep 2026 - Oct 2026",
+    summary:
+      "CampusOne is a centralized platform that connects Attendance Marking, Event Management, and Complaint Management into a single unified system.",
+    details: [
+      "Developed a centralized platform integrating attendance management, event management, and complaint management into a unified system.",
+      "Collaborated in a three-member team, taking primary responsibility for the Complaint Management module.",
+      "Contributed to requirements engineering, system architecture, and software design decisions.",
+      "Designed the complaint workflow to support role-based access control (RBAC), structured submission, image uploads, status updates, and resolution tracking."
+    ],
+    tech: ["React", "FastAPI", "PostgreSQL", "Neon"],
+    repo: "https://github.com/R-Sundararajan/CampusOne",
+    liveDemo: "https://campusone-padk.onrender.com/login",
+    images: [
+      "/images/campusone_01.png",
+      "/images/campusone_02.png",
+      "/images/campusone_03.png"
+    ]
+  }
+];
 
 export default projectContent;

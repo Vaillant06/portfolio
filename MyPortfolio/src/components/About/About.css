@@ -1,0 +1,72 @@
+.about-terminal-card {
+  padding: 1.25rem 1.5rem;
+}
+
+.about-terminal-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 2rem;
+}
+
+.terminal-prompt {
+  color: #fb923c;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.about-typed-text {
+  color: #fafafa;
+  font-size: clamp(0.95rem, 1.5vw, 1.08rem);
+}
+
+.about-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  margin-left: 3px;
+  vertical-align: -0.15em;
+  background-color: #ea580c;
+  animation: blinkCursor 0.9s steps(2, start) infinite;
+}
+
+@keyframes blinkCursor {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.about-bento-card {
+  padding: 1.55rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-bento-card:hover {
+  transform: translateY(-4px);
+}
+
+.about-card-title {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: #fafafa;
+  margin-bottom: 0.55rem;
+}
+
+.about-card-text {
+  color: #a1a1aa;
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-cursor {
+    animation: none;
+  }
+}

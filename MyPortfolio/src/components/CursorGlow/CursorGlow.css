@@ -1,0 +1,24 @@
+.cursor-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(
+    circle,
+    rgba(234, 88, 12, 0.11) 0%,
+    rgba(251, 146, 60, 0.04) 40%,
+    transparent 70%
+  );
+  will-change: transform;
+  transition: opacity 0.25s ease;
+}
+
+@media (prefers-reduced-motion: reduce), (pointer: coarse) {
+  .cursor-glow {
+    display: none;
+  }
+}

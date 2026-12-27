@@ -1,32 +1,35 @@
-import { motion, useAnimation, useInView } from "framer-motion";
-import { useEffect, useRef } from "react";
+import { motion as Motion, useReducedMotion } from "framer-motion";
 
-export default function ScrollReveal({ children, delay = 0 }) {
-  const ref = useRef(null);
-  const controls = useAnimation();
-  const isInView = useInView(ref, { once: true, amount: 0.1 });
+/**
+ * Scroll-triggered entrance wrapper using Framer Motion.
+ */
+export default function ScrollReveal({
+  children,
+  delay = 0,
+  duration = 1.1,
+  yOffset = 36,
+  amount = 0.08,
+  className = ""
+}) {
+  const prefersReducedMotion = useReducedMotion();
 
-  useEffect(() => {
-    if (isInView) {
-      controls.start("visible");
-    }
-  }, [isInView, controls]);
+  if (prefersReducedMotion) {
+    return <div className={className}>{children}</div>;
+  }
 
   return (
-    <motion.div
-      ref={ref}
-      initial="hidden"
-      animate={controls}
-      variants={{
-        hidden: { opacity: 0, y: 40 },
-        visible: {
-          opacity: 1,
-          y: 0,
-          transition: { duration: 0.8, delay },
-        },
+    <Motion.div
+      className={className}
+      initial={{ opacity: 0, y: yOffset }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount }}
+      transition={{
+        duration,
+        delay,
+        ease: [0.22, 1, 0.36, 1]
       }}
     >
       {children}
-    </motion.div>
+    </Motion.div>
   );
 }

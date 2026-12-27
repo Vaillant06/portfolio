@@ -1,0 +1,29 @@
+.leadership-carousel-card {
+  padding: 1rem;
+}
+
+.leadership-role-card {
+  padding: 1.55rem;
+}
+
+.leadership-role-card:hover {
+  transform: translateY(-4px);
+}
+
+.leadership-org {
+  font-size: 0.8rem;
+  color: #fb923c;
+  letter-spacing: 0.02em;
+}
+
+.leadership-role-title {
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: #fafafa;
+}
+
+.leadership-role-desc {
+  color: #a1a1aa;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}

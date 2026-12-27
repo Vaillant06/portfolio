@@ -1,53 +1,54 @@
-import "./Projects.css";
-
-import { useState, useRef } from "react";
+import { useRef, useState } from "react";
+import { AnimatePresence } from "framer-motion";
+import projectContent from "../../constants/ProjectContent";
 import ScrollReveal from "../ScrollReveal/ScrollReveal";
+import SectionHeader from "../SectionHeader/SectionHeader";
 import ProjectCard from "../ProjectCard/ProjectCard";
 import ProjectDetail from "../ProjectDetail/ProjectDetail";
 
-import ProjectContent from "../../constants/ProjectContent"
-
 export default function Projects() {
-
-  const [selectedProject, setSelectedProject] = useState(ProjectContent[0]);
+  const [selectedProject, setSelectedProject] = useState(null);
   const detailRef = useRef(null);
 
+  const handleViewProject = (project) => {
+    setSelectedProject(project);
+    setTimeout(() => {
+      detailRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }, 120);
+  };
+
   return (
-    <section id="projects" className="snap container-fluid bg-dark py-5">
-      <ScrollReveal delay={0.3}>
-      <div className="container-fluid">
-          <h1 className="fw-bold fs-1 text-white text-center mb-2">Projects</h1>
-          <p className="text-light text-center mb-5">
-            Click view to see projects in detail
-          </p>
+    <section id="projects" className="portfolio-section">
+      <ScrollReveal className="container">
+        <SectionHeader
+          badge="Projects"
+          icon="bi-kanban"
+          title="Featured Work"
+          subtitle="Select View on any project card to inspect implementation details, tech stack, and screenshots."
+        />
 
         <div className="row g-4">
-          {ProjectContent.map((project) => (
+          {projectContent.map((project, index) => (
             <ProjectCard
               key={project.id}
               project={project}
+              delay={index * 0.06}
               isActive={selectedProject?.id === project.id}
-              onView={() => {
-                setSelectedProject(project)
-                setTimeout(() => {
-                  detailRef.current?.scrollIntoView({ behavior: "smooth" })
-                }, 200)
-              }}
+              onView={() => handleViewProject(project)}
             />
           ))}
         </div>
 
-        {selectedProject && (
-          <ProjectDetail
-            project={selectedProject}
-            refProp={detailRef}
-            onClose={() => {
-              setSelectedProject(null)
-              window.scrollTo({ top: 0, behavior: "smooth" })
-            }}
-          />
-        )}
-      </div>
+        <AnimatePresence mode="wait">
+          {selectedProject && (
+            <ProjectDetail
+              key={selectedProject.id}
+              project={selectedProject}
+              refProp={detailRef}
+              onClose={() => setSelectedProject(null)}
+            />
+          )}
+        </AnimatePresence>
       </ScrollReveal>
     </section>
   );
