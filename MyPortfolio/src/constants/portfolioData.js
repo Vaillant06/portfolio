@@ -31,7 +31,7 @@ export const aboutData = {
       id: "fullstack",
       icon: "bi-diagram-3",
       title: "Full-Stack & SDLC",
-      text: "Hands-on experience in developing full-stack applications, with a strong understanding of system design and the Software Development Life Cycle (SDLC)."
+      text: "Hands-on experience in developing full-stack applications, with a clear understanding of system design and the Software Development Life Cycle (SDLC)."
     },
     {
       id: "dsa",
