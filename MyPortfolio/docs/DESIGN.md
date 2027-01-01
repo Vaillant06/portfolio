@@ -81,6 +81,12 @@
         - close button on the top right
     view button should display the above mentioned details below the project section (Initially hidden)
 - Education section should list the education and achievements
+- Internships Section:
+    - Image(Top) + Details(Bottom) card horizontally
+     - Use rounded rectangular cards
+- Certifications section:
+    - Certifications grid (4 per row)
+    - Use rounded rectangular cards
 - Leadership section:
     - carousel of images on left
     - Mention the Roles on the right

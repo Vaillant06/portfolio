@@ -151,6 +151,35 @@ Skills should appear progressively, with subtle movement or highlighting. Avoid 
         - CGPA: 8.83
         - Received scholarship for Department Rank II
 
+6. Internship Section:
+    - Images path: MyPortfolio/public/images/internships
+    - Image + Details (vertical) cards
+    - Details:
+        - 1. Codsoft:
+            - Role: Web Developer Intern
+            - Duration: 10 Jun 2025 - 10 Jul 2025
+            - Description: Learnt about HTML, CSS, JS and deployed a static Web application
+            - Project:
+                - Title: Weather App
+                - Github: https://github.com/Vaillant06/WeatherApp
+                - Live Demo: https://weatherapp-0zxf.onrender.com
+
+        - 2. Tamizhan Skills:
+            - Role: MERN Stack Developer intern
+            - Duration: 01 Jun 2026 - 30 Jun 2026 
+            - Description: Learn about MERN framework and deployed an E-Commerce Web application
+            - Project:
+                - Title: Alabiba - E-Commerce Web Application
+                - Github: https://github.com/Vaillant06/Alabiba-Shopping-cart-app
+                - Live Demo: https://alabiba-frontend.vercel.app/
+
+7. Certifications section:
+    - Images path: MyPortfolio/public/images/certifications
+        - Grid style(3 cards per row)
+        - Image + Name of the certification in each card
+        - The image should open light modal on click  for enlarged view
+        - Close using button on top right, esc or click outside 
+
 6. Leadership section:
     - Technical Core Committee Member of SSN IT Procode Club
     - Active Volunteer in SSN YRC and participating in various activities like Drug Awareness Programme, School Wall painting Programme, Village Cleaning Programmee, etc.

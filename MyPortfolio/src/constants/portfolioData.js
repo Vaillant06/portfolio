@@ -139,6 +139,82 @@ export const educationData = [
   }
 ];
 
+export const internshipsData = [
+  {
+    id: "codsoft",
+    company: "CodSoft",
+    role: "Web Developer Intern",
+    duration: "10 Jun 2025 - 10 Jul 2025",
+    description:
+      "Learnt about HTML, CSS, JS and deployed a static Web application.",
+    projectTitle: "Weather App",
+    repo: "https://github.com/Vaillant06/WeatherApp",
+    liveDemo: "https://weatherapp-0zxf.onrender.com",
+    image: "/images/internships/codsoft.png",
+    imageAlt: "CodSoft Web Development Internship Certificate"
+  },
+  {
+    id: "tamizhan-skills",
+    company: "Tamizhan Skills",
+    role: "MERN Stack Developer Intern",
+    duration: "01 Jun 2026 - 30 Jun 2026",
+    description:
+      "Learnt about MERN framework and deployed an E-Commerce Web application.",
+    projectTitle: "Alabiba - E-Commerce Web Application",
+    repo: "https://github.com/Vaillant06/Alabiba-Shopping-cart-app",
+    liveDemo: "https://alabiba-frontend.vercel.app/",
+    image: "/images/internships/tamizhanskills.png",
+    imageAlt: "Tamizhan Skills MERN Stack Internship Certificate"
+  }
+];
+
+export const certificationsData = [
+  {
+    id: "nptel-ai-earth",
+    name: "AI for Earth Observation",
+    issuer: "NPTEL · IIT Madras",
+    image: "/images/certifications/nptelcs98.png",
+    imageAlt: "NPTEL Elite Topper Certificate for AI for Earth Observation"
+  },
+  {
+    id: "nptel-privacy-security",
+    name: "Privacy and Security in Online Social Media",
+    issuer: "NPTEL · IIIT Hyderabad",
+    image: "/images/certifications/nptelcs117.png",
+    imageAlt:
+      "NPTEL Elite Certificate for Privacy and Security in Online Social Media"
+  },
+  {
+    id: "unstop-cloud-ai",
+    name: "Cloud Computing with AI",
+    issuer: "Unstop",
+    image: "/images/certifications/unstop.png",
+    imageAlt: "Unstop Certificate of Completion for Cloud Computing with AI"
+  },
+  {
+    id: "ieee-eds",
+    name: "2026 Certificate of Membership",
+    issuer: "IEEE Electron Devices Society",
+    image: "/images/certifications/ieeeeds.png",
+    imageAlt: "IEEE Electron Devices Society 2026 Certificate of Membership"
+  },
+  {
+    id: "nation-builders-2026",
+    name: "The Nation Builders 2026 — YouThinkistan Featured Voice",
+    issuer: "Youthisthan Foundation",
+    image: "/images/certifications/nationbuilders2026.png",
+    imageAlt: "Certificate of Appreciation for The Nation Builders 2026"
+  },
+  {
+    id: "scaler-wispr-flow",
+    name: "India Runs on Voice Grand Finale",
+    issuer: "Scaler × Wispr Flow",
+    image: "/images/certifications/scalerxwispr.png",
+    imageAlt:
+      "Scaler and Wispr Flow Certificate of Participation for India Runs on Voice"
+  }
+];
+
 export const leadershipData = {
   roles: [
     {
