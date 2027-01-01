@@ -105,8 +105,8 @@ export default function Hero() {
               </a>
 
               <a href="#about" className="btn-outline-subtle">
-                <i className="bi bi-grid-3x3-gap" aria-hidden="true" />
-                <span>Explore more</span>
+                <span>Let's Explore</span>
+                <i className="bi bi-arrow-down-right-square-fill fs-5" aria-hidden="true" />
               </a>
             </Motion.div>
 
