@@ -46,6 +46,20 @@
   max-width: 540px;
 }
 
+.hero-location {
+  color: #a1a1aa;
+  font-size: 0.9rem;
+  padding: 0.42rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(39, 39, 42, 0.72);
+  border: 1px solid rgba(250, 250, 250, 0.08);
+}
+
+.hero-location-icon {
+  color: #fb923c;
+  font-size: 0.95rem;
+}
+
 .hero-image-frame {
   width: 100%;
   max-width: 390px;

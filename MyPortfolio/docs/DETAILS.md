@@ -10,6 +10,7 @@
         - I am Sreenath (orange emoji)
         - I love to build projects that solves real-world problems
         - Resume button: MyPortfolio/public/files/Resume.pdf
+        - Location (icon): Madurai, TamilNadu, India
     
 2. About Section:
     - Currently pursuing B.Tech in Information Technology at SSN College of Engineering, Chennai.

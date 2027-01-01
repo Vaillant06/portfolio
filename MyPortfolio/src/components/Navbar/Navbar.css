@@ -51,6 +51,12 @@
   padding: 0;
 }
 
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar-links {
+    gap: 1.05rem;
+  }
+}
+
 .navbar-link-item {
   color: #a1a1aa;
   text-decoration: none;

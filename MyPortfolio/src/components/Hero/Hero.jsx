@@ -104,11 +104,26 @@ export default function Hero() {
                 <span>Resume</span>
               </a>
 
-              <a href="#projects" className="btn-outline-subtle">
+              <a href="#about" className="btn-outline-subtle">
                 <i className="bi bi-grid-3x3-gap" aria-hidden="true" />
-                <span>View Projects</span>
+                <span>Explore more</span>
               </a>
             </Motion.div>
+
+            {heroData.location && (
+              <Motion.div
+                className="hero-location d-inline-flex align-items-center justify-content-center justify-content-lg-start gap-2 mt-4"
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={textTransition(0.44)}
+              >
+                <i
+                  className="bi bi-geo-alt-fill hero-location-icon"
+                  aria-hidden="true"
+                />
+                <span className="font-mono-tech">{heroData.location}</span>
+              </Motion.div>
+            )}
           </div>
 
           {/* Right: User Image */}

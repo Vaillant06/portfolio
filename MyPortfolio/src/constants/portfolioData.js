@@ -3,6 +3,7 @@ export const heroData = {
   name: "I am Sreenath",
   emoji: "🍊",
   tagline: "I love to build projects that solve real-world problems.",
+  location: "Madurai, Tamil Nadu, India",
   image: "/images/User.png",
   resumeUrl: "/files/Resume.pdf"
 };
